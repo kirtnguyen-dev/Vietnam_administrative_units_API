@@ -1,0 +1,24 @@
+{
+  "name": "api-dvhc-vn-2026",
+  "version": "1.0.0",
+  "description": "API du lieu don vi hanh chinh cap xa Viet Nam tu file Excel 22/05/2026.",
+  "main": "index.js",
+  "scripts": {
+    "import": "node scripts/import-xls.js",
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "check": "node --check src/server.js && node --check scripts/import-xls.js"
+  },
+  "keywords": [
+    "vietnam",
+    "dvhc",
+    "api",
+    "administrative-units"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "xlsx": "^0.18.5"
+  }
+}

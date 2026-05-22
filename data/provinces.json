@@ -1,0 +1,172 @@
+[
+  {
+    "code": "01",
+    "name": "Thành phố Hà Nội",
+    "wardCount": 126
+  },
+  {
+    "code": "04",
+    "name": "Tỉnh Cao Bằng",
+    "wardCount": 56
+  },
+  {
+    "code": "08",
+    "name": "Tỉnh Tuyên Quang",
+    "wardCount": 124
+  },
+  {
+    "code": "11",
+    "name": "Tỉnh Điện Biên",
+    "wardCount": 45
+  },
+  {
+    "code": "12",
+    "name": "Tỉnh Lai Châu",
+    "wardCount": 38
+  },
+  {
+    "code": "14",
+    "name": "Tỉnh Sơn La",
+    "wardCount": 75
+  },
+  {
+    "code": "15",
+    "name": "Tỉnh Lào Cai",
+    "wardCount": 99
+  },
+  {
+    "code": "19",
+    "name": "Tỉnh Thái Nguyên",
+    "wardCount": 92
+  },
+  {
+    "code": "20",
+    "name": "Tỉnh Lạng Sơn",
+    "wardCount": 65
+  },
+  {
+    "code": "22",
+    "name": "Tỉnh Quảng Ninh",
+    "wardCount": 54
+  },
+  {
+    "code": "24",
+    "name": "Tỉnh Bắc Ninh",
+    "wardCount": 99
+  },
+  {
+    "code": "25",
+    "name": "Tỉnh Phú Thọ",
+    "wardCount": 148
+  },
+  {
+    "code": "31",
+    "name": "Thành phố Hải Phòng",
+    "wardCount": 114
+  },
+  {
+    "code": "33",
+    "name": "Tỉnh Hưng Yên",
+    "wardCount": 104
+  },
+  {
+    "code": "37",
+    "name": "Tỉnh Ninh Bình",
+    "wardCount": 129
+  },
+  {
+    "code": "38",
+    "name": "Tỉnh Thanh Hóa",
+    "wardCount": 166
+  },
+  {
+    "code": "40",
+    "name": "Tỉnh Nghệ An",
+    "wardCount": 130
+  },
+  {
+    "code": "42",
+    "name": "Tỉnh Hà Tĩnh",
+    "wardCount": 69
+  },
+  {
+    "code": "44",
+    "name": "Tỉnh Quảng Trị",
+    "wardCount": 78
+  },
+  {
+    "code": "46",
+    "name": "Thành phố Huế",
+    "wardCount": 40
+  },
+  {
+    "code": "48",
+    "name": "Thành phố Đà Nẵng",
+    "wardCount": 94
+  },
+  {
+    "code": "51",
+    "name": "Tỉnh Quảng Ngãi",
+    "wardCount": 96
+  },
+  {
+    "code": "52",
+    "name": "Tỉnh Gia Lai",
+    "wardCount": 135
+  },
+  {
+    "code": "56",
+    "name": "Tỉnh Khánh Hòa",
+    "wardCount": 65
+  },
+  {
+    "code": "66",
+    "name": "Tỉnh Đắk Lắk",
+    "wardCount": 102
+  },
+  {
+    "code": "68",
+    "name": "Tỉnh Lâm Đồng",
+    "wardCount": 124
+  },
+  {
+    "code": "75",
+    "name": "Thành phố Đồng Nai",
+    "wardCount": 95
+  },
+  {
+    "code": "79",
+    "name": "Thành phố Hồ Chí Minh",
+    "wardCount": 168
+  },
+  {
+    "code": "80",
+    "name": "Tỉnh Tây Ninh",
+    "wardCount": 96
+  },
+  {
+    "code": "82",
+    "name": "Tỉnh Đồng Tháp",
+    "wardCount": 102
+  },
+  {
+    "code": "86",
+    "name": "Tỉnh Vĩnh Long",
+    "wardCount": 124
+  },
+  {
+    "code": "91",
+    "name": "Tỉnh An Giang",
+    "wardCount": 102
+  },
+  {
+    "code": "92",
+    "name": "Thành phố Cần Thơ",
+    "wardCount": 103
+  },
+  {
+    "code": "96",
+    "name": "Tỉnh Cà Mau",
+    "wardCount": 64
+  }
+]
